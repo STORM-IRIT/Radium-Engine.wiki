@@ -18,7 +18,7 @@
 * Proper shaders for wireframe / flat etc 
 * Better sharing of render parameters (e.g materials)
 
- ## Merging Vortex Engine
+## Merging Vortex Engine
 
 ## Documentation and code consistency
 * Document all classes and enforce it (cf. code reviews)
