@@ -24,10 +24,11 @@
 
 ## Applications
 * Qt editor 
-  * Extendable
-  * Code instrumentation
-* "Game application"
+  * Profiling tools
+  * ...
+* "Game application" 
   * In-game UI facilities (UI, ...)
+  * ...
 
 ## Merging Vortex Engine
 
