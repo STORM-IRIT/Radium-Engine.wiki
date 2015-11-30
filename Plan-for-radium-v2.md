@@ -18,6 +18,7 @@
 * Proper shaders for wireframe / flat etc 
 * Better sharing of render parameters (e.g materials)
 * CUDA Interop
+* Proper asset management
 
 ## Plugins
 * True dynamic plugins
