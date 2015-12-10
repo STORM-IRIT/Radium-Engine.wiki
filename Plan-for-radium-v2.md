@@ -11,6 +11,7 @@
 * finish grids (#37) and remove old stuff
 * Asynchronous Tasks(#24)
 * Templated acceleration structures (DBVH, Kd-tree, ...)
+    * Kd-tree with real median-cut, approximated median-cut and SAH
 
 ## Engine 
 * Refactor of object system with proper ownership (#35) and RAII
@@ -19,6 +20,11 @@
 * Better sharing of render parameters (e.g materials)
 * CUDA Interop
 * Proper asset management
+* Rendering :
+    * Full offline raytracing
+    * Progressive raytracing : one pass = raytracing of depth 1
+        * CPU version and GPU version
+    * Hybrid CPU/GPU : Raster for diffus and screen-space stuff, raytrace for reflection and fancy stuff
 
 ## Plugins
 * True dynamic plugins
