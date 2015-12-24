@@ -8,6 +8,9 @@
 ## Core
 * Math primtive files renaming
 * efficient geometry primitives (e.g intersection, raycast, etc.)
+    * Low level intersection interface : input ray, shape, output intersection, posibly more ?
+    * intersection "collectors" : single raycast, all points, all positive points
+    * shape aware collector (give face number, point, etc)
 * finish grids (#37) and remove old stuff
 * Asynchronous Tasks(#24)
 * Templated acceleration structures (DBVH, Kd-tree, ...)
