@@ -11,14 +11,15 @@
     * Low level intersection interface : input ray, shape, output intersection, posibly more ?
     * intersection "collectors" : single raycast, all points, all positive points
     * shape aware collector (give face number, point, etc)
-* finish grids (#37) and remove old stuff
+* finish grids (#37) and remove old stuff **Done**
 * Asynchronous Tasks(#24)
 * Templated acceleration structures (DBVH, Kd-tree, ...)
     * Kd-tree with real median-cut, approximated median-cut and SAH
 
 ## Engine 
-* Refactor of object system with proper ownership (#35) and RAII
-* Better communication interface across systems/components (#28 and #29)
+* Refactor of object system with proper ownership (#35) and RAII **In progress**
+* Better communication interface across systems/components (#28 and #29) **In progress**
+    * The component communicator is now working.
 * Proper shaders for wireframe / flat etc 
 * Better sharing of render parameters (e.g materials)
 * CUDA Interop
@@ -30,8 +31,8 @@
     * Hybrid CPU/GPU : Raster for diffus and screen-space stuff, raytrace for reflection and fancy stuff
 
 ## Plugins
-* True dynamic plugins
-* Qt free plugins system
+* True dynamic plugins **Done**
+* Qt free plugins system ** Won't do**
 
 ## Applications
 * Qt editor 
