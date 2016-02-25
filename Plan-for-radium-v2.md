@@ -7,7 +7,7 @@
 
 ## Core
 * Math primtive files renaming
-* efficient geometry primitives (e.g intersection, raycast, etc.)
+* efficient geometry primitives (e.g intersection, raycast, etc.) (#76)
     * Low level intersection interface : input ray, shape, output intersection, posibly more ?
     * intersection "collectors" : single raycast, all points, all positive points
     * shape aware collector (give face number, point, etc)
@@ -20,10 +20,10 @@
 * Refactor of object system with proper ownership (#35) and RAII **In progress**
 * Better communication interface across systems/components (#28 and #29) **In progress**
     * The component communicator is now working.
-* Proper shaders for wireframe / flat etc 
-* Better sharing of render parameters (e.g materials)
+* Proper shaders for wireframe / flat etc (#78)
+* Better sharing of render parameters (e.g materials) (#35)
 * CUDA Interop
-* Proper asset management
+* Proper asset management (in progress)
 * Rendering :
     * Full offline raytracing
     * Progressive raytracing : one pass = raytracing of depth 1
