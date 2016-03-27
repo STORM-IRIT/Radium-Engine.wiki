@@ -2,8 +2,8 @@ Shader programs are managed through their `ShaderConfiguration`, which contains 
 
 Unless you are sure you have access to an OpenGL context (which means you are in `Ra::Gui::Viewer::startRendering()` or its callees), you must only manipulate the materials' render technique's shader configuration.
 
-## Manipulating `ShaderConfiguration`s
-Basically, a `ShaderConfiguration` is a simple container with a name, and shader objects names.
+## Manipulating ShaderConfigurations
+Basically, a shader configuration is a simple container with a name, and shader objects names.
 
 There are two valid ways to build a shader configuration : 
 
@@ -30,7 +30,7 @@ ShaderConfiguration config("Plain", "../Shaders/Plain.vert.glsl", "../Shaders/Pl
 ```
 
 ### ShaderConfigurationFactory
-If you know you will have to access the same `ShaderConfiguration` in multiple locations of your plugin(s), you can add it to the `ShaderConfigurationFactory` and then access it easier : 
+If you know you will have to access the same shader configuration in multiple locations of your plugin(s), you can add it to the `ShaderConfigurationFactory` and then access it easier : 
 
 ```
 #include <Engine/Renderer/RenderTechnique/ShaderProgram.hpp>
@@ -53,4 +53,5 @@ Ra::Engine::ShaderConfiguration config = ShaderConfigurationFactory::getConfigur
 
 Using first or second _adder_ will work only if the name is not empty. Otherwise it will warn and return.
 
-## Manipulating `ShaderProgram`s through the `ShaderProgramManager`
+You also have to add your configuration to the factory if you want to be able to change a render object to this 
+shader from the UI.
