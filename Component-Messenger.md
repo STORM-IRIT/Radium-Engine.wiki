@@ -11,7 +11,7 @@ be used by the `ComponentMessenger` to set the data to the
 former.
 
     // definition of callback
-    ComponentMessenger::CallbackTypes<T>::Setter data_in = std::bind( &FooComponent::setDataIn, this, std::placeholders::\_1 );
+    ComponentMessenger::CallbackTypes<T>::Setter data_in = std::bind( &FooComponent::setDataIn, this, std::placeholders::_1 );
 
     // registration
     ComponentMessenger::getInstance()->registerInput<T>( entity, this, "name", data_in );
