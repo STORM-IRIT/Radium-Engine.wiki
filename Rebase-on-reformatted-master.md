@@ -1,4 +1,4 @@
-PR #575 apply code style to all files.
+PR[#575](https://github.com/STORM-IRIT/Radium-Engine/pull/575) apply code style to all files.
 
 To easily update on reformatted master __this has not been deeply tested, use with caution, understand what you do__
 
