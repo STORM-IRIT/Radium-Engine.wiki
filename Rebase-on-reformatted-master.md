@@ -1,8 +1,10 @@
 PR[#575](https://github.com/STORM-IRIT/Radium-Engine/pull/575) apply code style to all files.
 
-To easily update on reformatted master __this has not been deeply tested, use with caution, understand what you do__
+To easily update on reformatted master, the idea is to first create a temporary version of master with all the modification _except_ format, rebase on this noformat version, and reapply formating.
 
-first clean you history, it will ease further merges.
+ __this has not been deeply tested, use with caution, understand what you do__
+
+first clean you history, it will ease further merges (as usual rebase -i on the first commit you don't want to touch, squash and fix) __SAVE YOUR BRANCH BEFORE ANY REBASE/FORCE PUSH__
 
 then prepare rebase, by creating a master without reformating:
 
@@ -10,7 +12,7 @@ then prepare rebase, by creating a master without reformating:
 git fetch
 git checkout origin/master
 git checkout -b noformat
-# do not pick **format only *** commits in the rebase
+# do not pick *** format only *** commits in the rebase
 git rebase -i cd71758a5
 ```
 rebase your branch on this noformat branch, resolve appropriately conflicts
@@ -26,7 +28,8 @@ git rebase -i origin/master
 in case of conflict take your branch version (ie REMOTE version in the case of a rebase).
 then format __after each merge, before rebase --continue__ and add all modified files (`git add -u`).
 To this end you can call clang-format on the modified files,  use script that format all `./scripts/format-all.sh`
-or use the gh-formatter trick, but it's longer ...
+or use the gh-formatter trick, but it's longer ... the new master have a github action associated with the branch gh-formatter, whenever you push on this branch, it reformat all the file and add a "*** format only ***" commit with all the modifications.
+
 ```
 git checkout -b gh-formatter
 git push --set-upstream yourrepo
