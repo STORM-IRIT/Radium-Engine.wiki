@@ -1,6 +1,8 @@
 PR[#575](https://github.com/STORM-IRIT/Radium-Engine/pull/575) apply code style to all files.
 
-To easily update on reformatted master, the idea is to first create a temporary version of master with all the modification _except_ format, rebase on this noformat version, and reapply formating.
+To easily update on reformatted master, the idea is to first create a temporary version of master with all the modification _except_ format, rebase on this noformat version, and reapply formatting.
+
+As an alternative, you can directly rebase on formatted master, and on any conflict first reformat your file then compare and merge.
 
  __this has not been deeply tested, use with caution, understand what you do__
 
