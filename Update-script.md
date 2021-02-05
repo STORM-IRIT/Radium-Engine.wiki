@@ -8,3 +8,10 @@ You can also change the paths in every find commands ( form `.` to `src` for ins
 
 Some manual tweaks are needed after for forward declaration.
 
+You can also "source" the file (this will run the script and also define the function in current bash), or copy/paste the functions in bash, to manually update _one_ namespace or include with 
+
+```sh
+update_include_from_filenames src/Radium/Include/Path/Before/file.hpp src/Radium/Dir/After/
+update_namespace My::NameSpace::Prefix::Before My::NameSpace::After::Replace::Prefix
+`` 
+
