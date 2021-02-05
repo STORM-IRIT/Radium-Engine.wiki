@@ -13,5 +13,5 @@ You can also "source" the file (this will run the script and also define the fun
 ```sh
 update_include_from_filenames src/Radium/Include/Path/Before/file.hpp src/Radium/Dir/After/
 update_namespace My::NameSpace::Prefix::Before My::NameSpace::After::Replace::Prefix
-`` 
+``` 
 
