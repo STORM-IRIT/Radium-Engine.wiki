@@ -1,3 +1,9 @@
+## UPDATE 2021
+The easiest way to deal with format issue, is to perform a complete reformat on any histories that has badly formatted files.
+
+see [here](http://www.dlyr.fr/stuff/2021/03/magic-rebase-and-format/) for some explanation.
+
+## How to deal with style
 PR[#575](https://github.com/STORM-IRIT/Radium-Engine/pull/575) apply code style to all files.
 
 To easily update on reformatted master, the idea is to first create a temporary version of master with all the modification _except_ format, rebase on this noformat version, and reapply formatting.
