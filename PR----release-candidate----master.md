@@ -11,7 +11,7 @@ git switch master
 git reset --hard origin/master
 git pull --ff-only origin/release-candidate
 ```
-Then to trigger CI, we need to remove [skip ci] from the 
+Then to trigger CI, we need to remove [skip ci] from the last commit (increase version)
 ```
 git commit --amend -m "`git log -1 --pretty=%B | sed 's/ \[skip ci\]//g'`"
 git push
