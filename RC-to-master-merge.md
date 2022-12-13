@@ -1,3 +1,9 @@
+PR are merged to release-candidate.
+
+Such that any Radium-Dependent project can be tested against it.
+
+Once every thing is ok, release-candidate is moved to master by a repo admin.
+
 must be done by hand
 ```
 git fetch origin
