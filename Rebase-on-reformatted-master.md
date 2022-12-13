@@ -1,6 +1,20 @@
 ## UPDATE 2021
 The easiest way to deal with format issue, is to perform a complete reformat on any histories that has badly formatted files.
 
+with pre-commit.py, simply reapply pre-commit hook is the easiest way to do that.
+so we replay all commits, reset/add them again, so it trigger pre-commit, and reformat.
+
+```
+git rebase --strategy-option=theirs -x 'git reset --soft HEAD~1 && \
+git commit -C HEAD@{1}' origin/release-candidate
+```
+
+in case of conflict 
+```
+git add -u && git commit -C HEAD@{1} && \
+git rebase --continue                   
+```
+
 see [here](http://www.dlyr.fr/2021/03/magic-rebase-and-format/) for some explanation.
 
 ## How to deal with style
