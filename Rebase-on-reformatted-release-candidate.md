@@ -1,7 +1,7 @@
 ## UPDATE 2021
 The easiest way to deal with format issue, is to perform a complete reformat on any histories that has badly formatted files.
 
-with pre-commit.py, simply reapply pre-commit hook is the easiest way to do that.
+With pre-commit.py, simply reapply pre-commit hook is the easiest way to do that. See [here](http://www.dlyr.fr/2021/03/magic-rebase-and-format/) for source of this process.
 
 First save a copy of your branch in its current stage:
 ```
@@ -24,8 +24,6 @@ in case of empty commit (e.g. if pre-commit ci commits some code formatting, tha
 ```
 git rebase --continue
 ```
-
-see [here](http://www.dlyr.fr/2021/03/magic-rebase-and-format/) for some explanation.
 
 To check if everything went well, you can compare code patch before/after the reformatting rebase
 ```
