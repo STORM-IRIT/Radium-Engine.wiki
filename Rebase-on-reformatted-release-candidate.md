@@ -5,8 +5,7 @@ with pre-commit.py, simply reapply pre-commit hook is the easiest way to do that
 so we replay all commits, reset/add them again, so it trigger pre-commit, and reformat.
 
 ```
-git rebase --strategy-option=theirs -x 'git reset --soft HEAD~1 && \
-git commit -C HEAD@{1}' origin/release-candidate
+git rebase --strategy-option=theirs -x 'git reset --soft HEAD~1 && git commit -C HEAD@{1}' origin/release-candidate
 ```
 
 in case of conflict 
