@@ -2,7 +2,13 @@
 The easiest way to deal with format issue, is to perform a complete reformat on any histories that has badly formatted files.
 
 with pre-commit.py, simply reapply pre-commit hook is the easiest way to do that.
-so we replay all commits, reset/add them again, so it trigger pre-commit, and reformat.
+
+First save a copy of your branch in its current stage:
+```
+git branch SAVE-to-compare
+```
+
+then we replay all commits, reset/add them again, so it trigger pre-commit, and reformat.
 
 ```
 git rebase --strategy-option=theirs -x 'git reset --soft HEAD~1 && git commit -C HEAD@{1}' origin/release-candidate
@@ -19,8 +25,19 @@ in case of empty commit (e.g. if pre-commit ci commits some code formatting, tha
 git rebase --continue
 ```
 
- 
 see [here](http://www.dlyr.fr/2021/03/magic-rebase-and-format/) for some explanation.
+
+To check if everything went well, you can compare code patch before/after the reformatting rebase
+```
+git format-patch origin/release-candidate --stdout > after.patch 
+git switch SAVE-to-compare
+git format-patch origin/release-candidate --stdout > before.patch 
+# remove commit number and sha
+cat after.patch |grep -v From | grep -v Subject > after-clean.patch
+cat before.patch |grep -v From | grep -v Subject > before-clean.patch
+diff --suppress-blank-empty -EwZbB before-clean.patch after-clean.patch
+```
+You can check any differences, and digg into `diff after.patch before.patch` (or better using meld with ignore spaces filter) to inspect the corresponding commmits.
 
 ## How to deal with style
 PR[#575](https://github.com/STORM-IRIT/Radium-Engine/pull/575) apply code style to all files.
