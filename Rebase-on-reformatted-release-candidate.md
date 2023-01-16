@@ -14,6 +14,12 @@ git add -u && git commit -C HEAD@{1} && \
 git rebase --continue                   
 ```
 
+in case of empty commit (e.g. if pre-commit ci commits some code formatting, that have already been done during rebase)
+```
+git rebase --continue
+```
+
+ 
 see [here](http://www.dlyr.fr/2021/03/magic-rebase-and-format/) for some explanation.
 
 ## How to deal with style
